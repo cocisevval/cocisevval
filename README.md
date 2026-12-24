@@ -31,6 +31,8 @@ improving my programming skills.
 | [The Last Shelter](https://github.com/cocisevval/the-last-shelter) | AI-assisted, story-driven 2D adventure platformer |
 | TEKNOFEST 2024 – Smart Cane | Assistive technology project – Navigation Application Software Team Member |
 | [Blender 3D Portfolio](https://github.com/cocisevval/blender-3d-portfolio) | A collection of 3D modeling studies and game assets |
+| [Student Grade Management](https://github.com/cocisevval/StudentGradeManagement) | C# Windows Forms application for student management, grade calculation, and local data storage. |
+
 
 
 
