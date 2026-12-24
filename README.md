@@ -24,13 +24,15 @@ improving my programming skills.
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
 
 
-## 🎮 My Projects
+## 📂 Featured Projects
 
 | Project | Description |
 |---|---|
-| Son Sığınak | Story-driven decision-based game |
-| Atık Avcıları | Educational recycling board game |
-| Duygu Dedektifleri | Educational emotion recognition card game |
+| [The Last Shelter](https://github.com/cocisevval/the-last-shelter) | AI-assisted, story-driven 2D adventure platformer |
+| TEKNOFEST 2024 – Smart Cane | Assistive technology project – Navigation Application Software Team Member |
+| [Blender 3D Portfolio](https://github.com/cocisevval/blender-3d-portfolio) | A collection of 3D modeling studies and game assets |
+
+
 
 ## 💻 Technical Focus
 
