@@ -32,19 +32,15 @@ improving my programming skills.
 | Atık Avcıları | Educational recycling board game |
 | Duygu Dedektifleri | Educational emotion recognition card game |
 
-## 📚 Currently Learning
+## 💻 Technical Focus
 
 - C# Programming
 - Windows Forms
-- Algorithms
+- Algorithms & Problem Solving
 - Game Development
-- 3D Modeling
-
+- 3D Modeling with Blender
 
 ---
 
 <div align="center">
 
-**Learning • Creating • Developing**
-
-</div>
